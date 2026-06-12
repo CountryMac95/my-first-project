@@ -6,6 +6,6 @@ A place to try things out.
 
 Clone the repo and explore.
 
-## Contibuting
+## Contributing
 
 Feel free to open issues or pull requests.
